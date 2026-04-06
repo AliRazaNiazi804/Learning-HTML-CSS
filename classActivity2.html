@@ -1,0 +1,70 @@
+<html lang="en">
+<body>
+    <form action="#" method="post" target="_blank" autocomplete="on" novalidate>
+        
+        <!-- Textarea needs a name and a closing tag -->
+        <textarea name="message" placeholder="Enter your message here..." cols="30" rows="10"></textarea>
+
+        <!-- Hidden inputs need a specific name to be useful -->
+        <input type="hidden" name="form_id" value="hidden_value_123">
+
+        <br> <!-- Added a break for better visual spacing -->
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
+
+<body>
+
+    <!-- Absolute URL -->
+    <a href="http://google.com">Google</a>
+
+    <!-- Relative URL -->
+    <a href="home.html">Home</a>
+
+    <!-- Class & ID -->
+    <p>This is line 1</p>
+    <p class="p1">This is line 2</p>
+    <p id="para">This is line 3</p>
+
+
+    <!-- Forms -->
+    <h1>Forms</h1>
+    <form action="#" method="get" target="_blank" autocomplete="on" novalidate>
+        <label for="">First Name</label>
+        <input type="text">
+
+        <input type="radio" value="male"> Male
+        <input type="radio" value="female"> Female <br>
+
+        <input type="checkbox" value="bookreading"> Book Reading
+
+        <input type="submit" value="submit">
+    </form>
+<!-- Line 39: Form container with attributes -->
+<form action="#" method="post" target="_blank" autocomplete="on" novalidate>
+  
+  <!-- Standard Dropdown (Select) -->
+  <label>Department</label>
+  <select>
+    <option value="cs">CS</option>
+    <option value="it">IT</option>
+    <option value="se" selected>SE</option> 
+    <!-- "SE" is the default choice -->
+  </select> <br>
+
+  <!-- Autocomplete List (Datalist) -->
+  <!-- datalist -->
+  <label>browsers</label>
+  <input list="browsers"> <!-- Links to the datalist via the ID -->
+  
+  <datalist id="browsers">
+    <option value="chrome">
+    <option value="firefox">
+    <option value="edge">
+  </datalist>
+</form>
+</body>
+
+</html>

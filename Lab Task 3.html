@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employment Application Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      font-size: 14px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .form-row {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 15px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .form-group label {
+      margin-bottom: 4px;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group input[type="url"],
+    .form-group input[type="tel"] {
+      padding: 4px;
+      font-size: 14px;
+      border: 1px solid #999;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .form-group textarea {
+      padding: 4px;
+      font-size: 14px;
+      border: 1px solid #999;
+      width: 100%;
+      height: 120px;
+      box-sizing: border-box;
+      resize: vertical;
+    }
+
+    .radio-group {
+      margin-bottom: 15px;
+    }
+
+    .radio-group label {
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .form-footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    .form-footer button {
+      padding: 4px 12px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .form-footer a {
+      color: blue;
+      text-decoration: underline;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Employment Application Form</h1>
+
+  <form action="#" method="post">
+
+    <!-- First Name & Last Name -->
+    <div class="form-row">
+      <div class="form-group">
+        <label for="firstname">First name *</label>
+        <input type="text" id="firstname" name="firstname" required>
+      </div>
+      <div class="form-group">
+        <label for="lastname">Last name *</label>
+        <input type="text" id="lastname" name="lastname" required>
+      </div>
+    </div>
+
+    <!-- Email -->
+    <div class="form-row">
+      <div class="form-group">
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+    </div>
+
+    <!-- Portfolio Website -->
+    <div class="form-row">
+      <div class="form-group">
+        <label for="portfolio">Portfolio website</label>
+        <input type="url" id="portfolio" name="portfolio" placeholder="http://">
+      </div>
+    </div>
+
+    <!-- Position -->
+    <div class="form-row">
+      <div class="form-group">
+        <label for="position">Position you are applying for *</label>
+        <input type="text" id="position" name="position" required>
+      </div>
+    </div>
+
+    <!-- Salary & Start Date -->
+    <div class="form-row">
+      <div class="form-group">
+        <label for="salary">Salary requirements</label>
+        <input type="text" id="salary" name="salary">
+      </div>
+      <div class="form-group">
+        <label for="startdate">When can you start?</label>
+        <input type="text" id="startdate" name="startdate">
+      </div>
+    </div>
+
+    <!-- Phone & Fax -->
+    <div class="form-row">
+      <div class="form-group">
+        <label for="phone">Phone *</label>
+        <input type="tel" id="phone" name="phone" required>
+      </div>
+      <div class="form-group">
+        <label for="fax">Fax</label>
+        <input type="tel" id="fax" name="fax">
+      </div>
+    </div>
+
+    <!-- Willing to Relocate -->
+    <div class="radio-group">
+      <label>Are you willing to relocate?</label>
+      <input type="radio" id="yes" name="relocate" value="yes" checked>
+      <label for="yes">Yes</label>
+      <input type="radio" id="no" name="relocate" value="no">
+      <label for="no">No</label>
+      <input type="radio" id="notsure" name="relocate" value="notsure">
+      <label for="notsure">Not sure</label>
+    </div>
+
+    <!-- Last Company -->
+    <div class="form-row">
+      <div class="form-group">
+        <label for="lastcompany">Last company you worked for</label>
+        <input type="text" id="lastcompany" name="lastcompany">
+      </div>
+    </div>
+
+    <!-- Reference / Comments / Questions -->
+    <div class="form-row">
+      <div class="form-group">
+        <label for="comments">Reference / Comments / Questions</label>
+        <textarea id="comments" name="comments"></textarea>
+      </div>
+    </div>
+
+    <!-- Submit Button & Link -->
+    <div class="form-footer">
+      <button type="submit">Send Application</button>
+      <a href="#">forms</a>
+    </div>
+
+  </form>
+
+</body>
+</html>

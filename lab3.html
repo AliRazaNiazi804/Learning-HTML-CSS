@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Form Attributes Demo 2</title>
+</head>
+
+<body>
+
+  <h2>HTML Form Attributes - Practice 2</h2>
+
+  <form action="#" method="post" target="_self">
+
+    <!-- search and datalist -->
+    <fieldset>
+      <legend>Search &amp; Autocomplete:</legend>
+
+      Search:<br>
+      <input type="search" name="query" placeholder="Search...">
+      <input type="button" value="Find"><br><br>
+
+      Favourite Browser:<br>
+      <input type="text" name="browser" list="browsers" placeholder="Type a browser...">
+      <datalist id="browsers">
+        <option value="Chrome">
+        <option value="Firefox">
+        <option value="Edge">
+        <option value="Safari">
+        <option value="Opera">
+      </datalist><br>
+    </fieldset>
+
+    <br>
+
+    <!-- radio buttons -->
+    <fieldset>
+      <legend>Gender:</legend>
+      <input type="radio" name="gender" value="male" checked> Male<br>
+      <input type="radio" name="gender" value="female"> Female<br>
+      <input type="radio" name="gender" value="other"> Other<br>
+    </fieldset>
+
+    <br>
+
+    <!-- meter and progress -->
+    <fieldset>
+      <legend>Meter &amp; Progress:</legend>
+
+      Meter (e.g. disk usage):<br>
+      <meter name="disk" value="0.6" min="0" max="1">60%</meter><br><br>
+
+      Progress (e.g. download):<br>
+      <progress value="70" max="100">70%</progress><br>
+    </fieldset>
+
+    <br>
+
+    <!-- checkboxes -->
+    <fieldset>
+      <legend>Interests:</legend>
+      <input type="checkbox" name="interest" value="web"> Web Development<br>
+      <input type="checkbox" name="interest" value="design"> UI/UX Design<br>
+      <input type="checkbox" name="interest" value="ai" checked> Artificial Intelligence<br>
+      <input type="checkbox" name="interest" value="mobile"> Mobile Development<br>
+    </fieldset>
+
+    <br>
+
+    <!-- date & time inputs -->
+    <fieldset>
+      <legend>Date &amp; Time Inputs:</legend>
+
+      Date:<br>
+      <input type="date" name="eventdate"><br>
+
+      Date and Time:<br>
+      <input type="datetime-local" name="eventdatetime"><br>
+
+      MONTH:<br>
+      <input type="month" name="eventmonth"><br>
+
+      Week:<br>
+      <input type="week" name="eventweek"><br>
+
+      Time:<br>
+      <input type="time" name="eventtime"><br>
+    </fieldset>
+
+    <br>
+
+    <!-- select dropdown -->
+    <fieldset>
+      <legend>Country:</legend>
+      <select name="country">
+        <option value="" disabled selected>-- Select Country --</option>
+        <option value="pk">Pakistan</option>
+        <option value="us">United States</option>
+        <option value="uk">United Kingdom</option>
+        <option value="ae">UAE</option>
+      </select>
+    </fieldset>
+
+    <br>
+
+    <!-- range and color -->
+    <fieldset>
+      <legend>Preferences:</legend>
+
+      Experience Level (0-10):<br>
+      <input type="range" name="experience" min="0" max="10" value="5"><br>
+
+      Favourite Color:<br>
+      <input type="color" name="favcolor" value="#6c63ff"><br>
+
+      Upload Profile Photo:<br>
+      <input type="file" name="photo" accept="image/*"><br>
+    </fieldset>
+
+    <br>
+
+    <!-- password and account -->
+    <fieldset>
+      <legend>Account Details:</legend>
+
+      Username:<br>
+      <input type="text" name="username" placeholder="Enter username" required maxlength="20"><br>
+
+      Password:<br>
+      <input type="password" name="password" placeholder="Min 8 chars" minlength="8" required><br><br>
+
+      <!-- disabled field -->
+      User ID (read only):<br>
+      <input type="text" name="userid" value="USR-001" disabled><br>
+    </fieldset>
+
+    <br>
+
+    <!-- number, email, tel, url -->
+    <fieldset>
+      <legend>More Details:</legend>
+
+      Age:<br>
+      <input type="number" name="age" min="1" max="120" value="21"><br>
+
+      Date of Birth:<br>
+      <input type="date" name="dob"><br>
+
+      Phone:<br>
+      <input type="tel" name="phone" placeholder="+92 300 0000000"><br>
+
+      Email:<br>
+      <input type="email" name="email" placeholder="you@example.com"><br>
+
+      Website:<br>
+      <input type="url" name="website" placeholder="https://example.com"><br>
+    </fieldset>
+
+    <br>
+
+    <!-- textarea -->
+    <fieldset>
+      <legend>Short Bio:</legend>
+      <textarea name="bio" rows="5" cols="40" placeholder="Write about yourself..."></textarea>
+    </fieldset>
+
+    <br>
+
+    <!-- personal info -->
+    <fieldset>
+      <legend>Personal Information:</legend>
+
+      First name:<br>
+      <input type="text" name="firstname" placeholder="Enter first name" value="Mickey"><br>
+
+      Last name:<br>
+      <input type="text" name="lastname" placeholder="Enter last name" value="Mouse"><br><br>
+
+      <input type="submit" value="Submit">
+    </fieldset>
+
+    <br>
+
+    <!-- hidden field -->
+    <input type="hidden" name="formVersion" value="v2.0">
+
+    <!-- terms checkbox -->
+    <input type="checkbox" name="terms" value="agreed" required>
+    I agree to the Terms and Conditions<br><br>
+
+    <!-- submit and reset -->
+    <input type="submit" value="Submit Form">
+    &nbsp;
+    <input type="reset" value="Reset">
+
+  </form>
+ 
+</body>
+
+</html>
